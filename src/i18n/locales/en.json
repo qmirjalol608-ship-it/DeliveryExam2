@@ -1,0 +1,63 @@
+﻿{
+  "appTitle": "Delivery Dashboard",
+  "tabs": {
+    "couriers": "Couriers",
+    "orders": "Orders"
+  },
+  "actions": {
+    "addCourier": "Add Courier",
+    "editCourier": "Edit Courier",
+    "addOrder": "Add Order",
+    "editOrder": "Edit Order",
+    "save": "Save",
+    "saving": "Saving...",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit"
+  },
+  "couriers": {
+    "fullname": "Full Name",
+    "email": "Email",
+    "phone": "Phone",
+    "vehicle": "Vehicle",
+    "actions": "Actions",
+    "empty": "No couriers found",
+    "deleteConfirmTitle": "Delete Courier",
+    "deleteConfirmMessage": "Are you sure you want to delete this courier?"
+  },
+  "orders": {
+    "customerName": "Customer Name",
+    "address": "Address",
+    "price": "Price",
+    "status": "Status",
+    "isPaid": "Payment Status",
+    "courier": "Courier",
+    "noCourier": "Unassigned",
+    "paid": "Paid",
+    "unpaid": "Unpaid",
+    "actions": "Actions",
+    "empty": "No orders found",
+    "notFoundFilter": "Nothing found",
+    "searchPlaceholder": "Search by customer name...",
+    "filterAll": "All",
+    "deleteConfirmTitle": "Delete Order",
+    "deleteConfirmMessage": "Are you sure you want to delete this order?"
+  },
+  "statuses": {
+    "pending": "Pending",
+    "on_the_way": "On the way",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled"
+  },
+  "validation": {
+    "customerNameRequired": "Customer name is required",
+    "addressRequired": "Address is required",
+    "pricePositive": "Price must be greater than 0",
+    "required": "This field is required"
+  },
+  "errors": {
+    "badRequest": "Invalid data provided (400)",
+    "notFound": "Not found (404)",
+    "serverError": "Server or network error occurred. Please try again."
+  }
+}

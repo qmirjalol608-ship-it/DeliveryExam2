@@ -1,0 +1,63 @@
+﻿{
+  "appTitle": "Delivery Boshqaruv Paneli",
+  "tabs": {
+    "couriers": "Kuryerlar",
+    "orders": "Buyurtmalar"
+  },
+  "actions": {
+    "addCourier": "Kuryer qo'shish",
+    "editCourier": "Kuryerni tahrirlash",
+    "addOrder": "Buyurtma qo'shish",
+    "editOrder": "Buyurtmani tahrirlash",
+    "save": "Saqlash",
+    "saving": "Saqlanmoqda...",
+    "cancel": "Bekor qilish",
+    "delete": "O'chirish",
+    "edit": "Tahrirlash"
+  },
+  "couriers": {
+    "fullname": "To'liq ism",
+    "email": "Elektron pochta",
+    "phone": "Telefon raqam",
+    "vehicle": "Transport turi",
+    "actions": "Amallar",
+    "empty": "Hozircha kuryerlar mavjud emas",
+    "deleteConfirmTitle": "Kuryerni o'chirish",
+    "deleteConfirmMessage": "Ushbu kuryerni o'chirishga ishonchingiz komilmi?"
+  },
+  "orders": {
+    "customerName": "Mijoz ismi",
+    "address": "Manzil",
+    "price": "Narx",
+    "status": "Holat",
+    "isPaid": "To'lov holati",
+    "courier": "Kuryer",
+    "noCourier": "Biriktirilmagan",
+    "paid": "To'langan",
+    "unpaid": "To'lanmagan",
+    "actions": "Amallar",
+    "empty": "Hozircha buyurtmalar mavjud emas",
+    "notFoundFilter": "Hech narsa topilmadi",
+    "searchPlaceholder": "Mijoz ismi bo'yicha qidirish...",
+    "filterAll": "Barchasi",
+    "deleteConfirmTitle": "Buyurtmani o'chirish",
+    "deleteConfirmMessage": "Ushbu buyurtmani o'chirishga ishonchingiz komilmi?"
+  },
+  "statuses": {
+    "pending": "Kutilmoqda",
+    "on_the_way": "Yo'lda",
+    "delivered": "Yetkazildi",
+    "cancelled": "Bekor qilindi"
+  },
+  "validation": {
+    "customerNameRequired": "Mijoz ismini kiritish majburiy",
+    "addressRequired": "Manzilni kiritish majburiy",
+    "pricePositive": "Narx 0 dan katta bo'lishi kerak",
+    "required": "Ushbu maydon to'ldirilishi shart"
+  },
+  "errors": {
+    "badRequest": "Ma'lumotlar noto'g'ri kiritildi (400)",
+    "notFound": "Topilmadi (404)",
+    "serverError": "Server yoki tarmoq xatosi yuz berdi. Qayta urinib ko'ring."
+  }
+}
